@@ -1,7 +1,12 @@
 ESTADO=1
 
 DESTACADO
-🎟️ Cupón: BLACK12
-Beneficio: -$260 | 12%
+🎟️ Cupón: CUARTOS3
+Beneficio: -$200
 Compra mínima: $2000
 Enlace https://meli.la/2gzHLvz
+
+🎟️ Cupón: CUARTOS4
+Beneficio: -$200
+Compra mínima: $2000
+Enlace https://meli.la/2KrmUMH
