@@ -1,7 +1,7 @@
 ESTADO=1
 
 DESTACADO
-🎟️ Cupón: BLACK12
-Beneficio: -$260 | 10%
-Compra mínima: $2000
-Enlace https://meli.la/2gzHLvz
+🎟️ Cupón: CYBERDAY
+Beneficio: -$500 | 10%
+Compra mínima: $2500
+Enlace https://meli.la/2KrmUMH
