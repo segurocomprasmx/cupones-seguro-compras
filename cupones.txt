@@ -1,7 +1,28 @@
 ESTADO=1
 
+🎟️ Cupón: PREVIADOBLE
+Beneficio: -$63 | 10%
+Compra mínima: $500
+Enlace https://meli.la/2ohB97c
+
+🎟️ Cupón: MELICONECTADIC
+Beneficio: -$60 | 10%
+Compra mínima: $500 TODO EL MES
+Enlace https://meli.la/1ieF2Zi
+
+🎟️ Cupón: DOBLEPREMIUM
+Beneficio: -$150 | 10%
+Compra mínima: $1200
+Enlace https://mercadolibre.com/sec/2AtiybX
+
+🎟️ Cupón: ELECTROHOME
+Beneficio: -$600 | 12%
+Compra mínima: $1400 PRODUCTOS SELECCIONADOS
+Enlace https://meli.la/2heN1hX
+
 DESTACADO
-🎟️ Cupón: CYBERDAY
-Beneficio: -$500 | 10%
+🎟️ Cupón: PREVIAFLASH
+Beneficio: -$313 | 10%
 Compra mínima: $2500
 Enlace https://meli.la/2KrmUMH
+
