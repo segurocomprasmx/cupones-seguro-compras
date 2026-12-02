@@ -1,19 +1,9 @@
 ESTADO=1
 
-🎟️ Cupón: PREVIADOBLE
-Beneficio: -$63 | 10%
-Compra mínima: $500
-Enlace https://meli.la/2ohB97c
-
 🎟️ Cupón: MELICONECTADIC
 Beneficio: -$60 | 10%
 Compra mínima: $500 TODO EL MES
 Enlace https://meli.la/1ieF2Zi
-
-🎟️ Cupón: DOBLEPREMIUM
-Beneficio: -$150 | 10%
-Compra mínima: $1200
-Enlace https://mercadolibre.com/sec/2AtiybX
 
 🎟️ Cupón: ELECTROHOME
 Beneficio: -$600 | 12%
@@ -21,22 +11,33 @@ Compra mínima: $1400 PRODUCTOS SELECCIONADOS
 Enlace https://meli.la/2heN1hX
 
 DESTACADO
-🎟️ Cupón: PREVIAFLASH
-Beneficio: -$313 | 10%
-Compra mínima: $2500
-Enlace https://meli.la/2KrmUMH
+🎟️ Cupón: PREVIAVIP
+Beneficio: -$75 | 10%
+Compra mínima: $600
+Enlace https://meli.la/2ohB97c
 
-🎟️ Cupón: DOBLEAHORRO
-Beneficio: -$600 | 10%
-Compra mínima: $5000
-Enlace https://meli.la/1orptMr
+🎟️ Cupón: DOBLEMANIA
+Beneficio: -$175 | 10%
+Compra mínima: $1400
+Enlace https://mercadolibre.com/sec/2AtiybX
 
-🎟️ Cupón: PREVIAEXTRA
-Beneficio: -$1080 | 10%
-Compra mínima: $9000
-Enlace https://meli.la/22LySxw
+🎟️ Cupón: PREVIAGO
+Beneficio: -$375 | 10%
+Compra mínima: $3000
+Enlace https://meli.la/1t49XAp
 
-🎟️ Cupón: DOBLEFEST
-Beneficio: -$2520 | 10%
-Compra mínima: $18000
+🎟️ Cupón: DOBLEPLUS
+Beneficio: -$720 | 10%
+Compra mínima: $6000
+Enlace https://meli.la/1nxvASZ
+
+🎟️ Cupón: PREVIATOP
+Beneficio: -$1200 | 10%
+Compra mínima: $10000
+Enlace https://meli.la/2AD7xEk
+
+🎟️ Cupón: DOBLESALE
+Beneficio: -$2800 | 10%
+Compra mínima: $20000
 Enlace https://meli.la/2QUVzRE
+
