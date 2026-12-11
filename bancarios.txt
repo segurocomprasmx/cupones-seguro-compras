@@ -1,1 +1,12 @@
+OPENBANK|OPBAHOHO|-$500 15%|Compra mínima: $2,500|https://meli.la/1r5N9E2
+AFIRME|AFRMHOHO|-$1000 15%|Compra mínima: $2,500|https://meli.la/274cUTv
+INBURSA|INBRHOHO|-$500 10%|Compra mínima: $2,500|https://meli.la/2wFwVmx
+MERCADO PAGO CRÉDITO SIN TARJETA|CREDITOHOHO|-$500 15%|Compra mínima: $2,500|https://meli.la/1FCDBnb
+DIDI|DIDIHOHO|-$500 15%|Compra mínima: $3,000|https://meli.la/2kKbUN7
+HSBC|HSBCHOHO|-$1000 10%|Compra mínima: $3,000|https://meli.la/1QFVkxP
+BANAMEX|BNMXHOHO|-$500 10%|Compra mínima: $3,500|https://meli.la/2Fa2RS2
+MERCADO PAGO CON TARJETA|TCMPHOHO|-$500 10%|Compra mínima: $4,000|https://meli.la/2EtP9dz
+BBVA|BBVAHOHO|-$500 10%|Compra mínima: $4,500|https://meli.la/2poqXAV
+AMERICAN EXPRESS|AMEXHOHO|-$500 10%|Compra mínima: $4,500|https://meli.la/13ypTrY
+SANTANDER|SANTHOHO|-$800 15%|Compra mínima: $5,000|https://meli.la/2zeEeuo
 
