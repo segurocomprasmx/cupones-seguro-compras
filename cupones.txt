@@ -4,30 +4,26 @@ ESTADO=1
 Beneficio: -$60 | 10%
 Compra mínima: $500 TODO EL MES
 Enlace https://meli.la/1ieF2Zi
+ESTADO=1
 
-🎟️ Cupón: QUINCENAVIP
-Beneficio: -$75 | 10%
-Compra mínima: $600
+🎟️ Cupón: QUINCENAGO
+Beneficio: -$88 | 10%
+Compra mínima: $700
 Enlace https://meli.la/2ohB97c
 
-🎟️ Cupón: QUINCENAPLUS
-Beneficio: -$175 | 10%
-Compra mínima: $1400
-Enlace https://meli.la/2Tq8nED
+🎟️ Cupón: REGALOSVIP
+Beneficio: -$225 | 10%
+Compra mínima: $1800
+Enlace https://meli.la/32V4U7e
 
 DESTACADO
-🎟️ Cupón: QUINCENAFLASH
-Beneficio: -$375 | 10%
-Compra mínima: $3000
+🎟️ Cupón: QUINCENA15
+Beneficio: -$394 | 15%
+Compra mínima: $2500
+Enlace https://meli.la/2KrmUMH
+
+🎟️ Cupón: NAVIDADBRILLA
+Beneficio: -$438 | 10%
+Compra mínima: $3500
 Enlace https://meli.la/1t49XAp
-
-🎟️ Cupón: QUINCENAFEST
-Beneficio: -$720 | 10%
-Compra mínima: $6000
-Enlace https://meli.la/2e5bVTi
-
-🎟️ Cupón: QUINCENAMAX
-Beneficio: -$1440 | 10%
-Compra mínima: $12000
-Enlace https://meli.la/2AD7xEk
 
