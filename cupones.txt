@@ -5,28 +5,26 @@ Beneficio: -$60 | 10%
 Compra mínima: $500 TODO EL MES
 Enlace https://meli.la/1ieF2Zi
 
+ESTADO=1
+
 DESTACADO
-🎟️ Cupón: NAVIDADTOP10OFF
-Beneficio: -$63 | 10%
-Compra mínima: $500
+🎟️ Cupón: NAVIDADAHORRO
+Beneficio: -$75 | 10%
+Compra mínima: $600
 Enlace https://meli.la/2ohB97c
 
-🎟️ Cupón: REGALOS10OFF
-Beneficio: -$150 | 10%
-Compra mínima: $1200
-Enlace https://meli.la/1zP3EbP
+🎟️ Cupón: NAVIDADFESTIVAL
+Beneficio: -$175 | 10%
+Compra mínima: $1400
+Enlace https://meli.la/2Tq8nED
 
-🎟️ Cupón: NAVIDADFELIZ10
-Beneficio: -$313 | 10%
-Compra mínima: $2500
-Enlace https://meli.la/2KrmUMH
+🎟️ Cupón: REGALOPREMIUM
+Beneficio: -$375 | 10%
+Compra mínima: $3000
+Enlace https://meli.la/1WPuLdh
 
-🎟️ Cupón: REGALOSESTELAR
-Beneficio: -$600 | 10%
-Compra mínima: $5000
-Enlace https://meli.la/1orptMr
+🎟️ Cupón: SORPRESASDENAVIDAD
+Beneficio: -$720 | 10%
+Compra mínima: $6000
+Enlace https://meli.la/2e5bVTi
 
-🎟️ Cupón: MAGIADEREGALO
-Beneficio: -$1200 | 10%
-Compra mínima: $10000
-Enlace https://meli.la/2UAKvS3
