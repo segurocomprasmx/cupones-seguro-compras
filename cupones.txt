@@ -5,26 +5,14 @@ Beneficio: -$60 | 10%
 Compra mínima: $500 TODO EL MES
 Enlace https://meli.la/1ieF2Zi
 
-ESTADO=1
-
-DESTACADO
-🎟️ Cupón: NAVIDADAHORRO
-Beneficio: -$75 | 10%
-Compra mínima: $600
+🎟️ Cupón: NAVIDADINCREIBLE
+Beneficio: -$180 | 10%
+Compra mínima: $700
 Enlace https://meli.la/2ohB97c
 
-🎟️ Cupón: NAVIDADFESTIVAL
-Beneficio: -$175 | 10%
-Compra mínima: $1400
-Enlace https://meli.la/2Tq8nED
-
-🎟️ Cupón: REGALOPREMIUM
-Beneficio: -$375 | 10%
-Compra mínima: $3000
-Enlace https://meli.la/1WPuLdh
-
-🎟️ Cupón: SORPRESASDENAVIDAD
-Beneficio: -$720 | 10%
-Compra mínima: $6000
-Enlace https://meli.la/2e5bVTi
+DESTACADO
+🎟️ Cupón: REGALOIDEAL
+Beneficio: -$500 | 10%
+Compra mínima: $3500
+Enlace https://meli.la/1t49XAp
 
