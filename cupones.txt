@@ -1,23 +1,18 @@
 ESTADO=1
 
-🎟️ Cupón: MCONECTDIC
-Beneficio: -$60 | 10%
-Compra mínima: $500 TODO EL MES
-Enlace https://meli.la/1ieF2Zi
-
 DESTACADO
-🎟️ Cupón: EXTRAQUINCENA
-Beneficio: -$100 | 10%
-Compra mínima: $800
+🎟️ Cupón: BOOMQUINCENA
+Beneficio: -$75 | 10%
+Compra mínima: $600
 Enlace https://meli.la/2ohB97c
 
-🎟️ Cupón: GOLDQUINCENAD
-Beneficio: -$300 | 10%
-Compra mínima: $2400
+🎟️ Cupón: OFFQUINCENA
+Beneficio: -$350 | 10%
+Compra mínima: $2800
 Enlace https://meli.la/2KrmUMH
 
-🎟️ Cupón: POWERQUINCENPOWER
-Beneficio: -$960 | 10%
-Compra mínima: $8000
-Enlace https://meli.la/2TVZWG8
+🎟️ Cupón: TOPQUINCENA
+Beneficio: -$720 | 10%
+Compra mínima: $6000
+Enlace https://meli.la/2e5bVTi
 
