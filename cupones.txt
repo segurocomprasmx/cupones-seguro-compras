@@ -1,23 +1,12 @@
 ESTADO=1
 
 DESTACADO
-🎟️ Cupón: VIPCIERRE
-Beneficio: -$1440 | 10%
-Compra mínima: $12000
-Enlace https://meli.la/2AD7xEk
-
-🎟️ Cupón: BOOMQUINCENA
-Beneficio: -$75 | 10%
-Compra mínima: $600
+🎟️ Cupón: ULTIMADEL2026
+Beneficio: -$63 | 10%
+Compra mínima: $500
 Enlace https://meli.la/2ohB97c
 
-🎟️ Cupón: OFFQUINCENA
-Beneficio: -$350 | 10%
-Compra mínima: $2800
+🎟️ Cupón: BYE2O26
+Beneficio: -$313 | 10%
+Compra mínima: $2500
 Enlace https://meli.la/2KrmUMH
-
-🎟️ Cupón: TOPQUINCENA
-Beneficio: -$720 | 10%
-Compra mínima: $6000
-Enlace https://meli.la/2e5bVTi
-
