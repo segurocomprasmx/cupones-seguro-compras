@@ -1,12 +1,22 @@
 ESTADO=1
 
 DESTACADO
-🎟️ Cupón: ULTIMADEL2026
-Beneficio: -$63 | 10%
-Compra mínima: $500
+🎟️ Cupón: REBAJAZO
+Beneficio: -$80 | 10%
+Compra mínima: $600
 Enlace https://meli.la/2ohB97c
 
-🎟️ Cupón: BYE2O26
-Beneficio: -$313 | 10%
+🎟️ Cupón: AHORRAZO
+Beneficio: -$150 | 10%
+Compra mínima: $1200
+Enlace https://mercadolibre.com/sec/2AtiybX
+
+🎟️ Cupón: PRECIAZO
+Beneficio: -$300 | 10%
 Compra mínima: $2500
 Enlace https://meli.la/2KrmUMH
+
+🎟️ Cupón: OFERTAZO
+Beneficio: -$720 | 10%
+Compra mínima: $6000
+Enlace https://meli.la/2e5bVTi
